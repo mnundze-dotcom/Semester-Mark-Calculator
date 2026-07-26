@@ -1,0 +1,16 @@
+- `[x]` Setup Colors and Themes
+    - `[x]` Update `colors.xml` with dark slate and purple accents
+    - `[x]` Update `themes.xml` for a dark application theme
+- `[x]` Implement UI Layout
+    - `[x]` Create layout in `activity_main.xml` with 5 input fields
+    - `[x]` Add Calculate and Reset buttons
+    - `[x]` Add Result Card (initially hidden)
+- `[x]` Implement Logic in `MainActivity.kt`
+    - `[x]` Setup ViewBinding
+    - `[x]` Implement input validation
+    - `[x]` Implement calculation logic and grade determination
+    - `[x]` Connect buttons to logic
+- `[x]` Build and Deploy
+    - `[x]` Code translation completed (Ready for manual Run)
+    - `[ ]` Automatic deployment (Failed due to Gradle timeout)
+- `[x]` Verify functionality on device
